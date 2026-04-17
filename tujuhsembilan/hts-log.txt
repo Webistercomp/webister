@@ -1,0 +1,13 @@
+HTTrack3.49-2 launched on Fri, 17 Apr 2026 21:22:22 at https://tujuhsembilan.com/
+(winhttrack https://tujuhsembilan.com/ -O "/Users/lazaaq/websites/tujuhsembilan" -%v )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+21:23:02	Error: 	"Not Found" (404) at link https://tujuhsembilan.com/public/logo.png (from https://tujuhsembilan.com/)
+21:23:02	Error: 	"Not Found" (404) at link https://tujuhsembilan.com/images/hero/map-cover-dark.svg (from https://tujuhsembilan.com/_next/static/css/b5161b26039b94b6.css)
+
+HTTrack Website Copier/3.49-2 mirror complete in 40 seconds : 40 links scanned, 37 files written (1443716 bytes overall) [635320 bytes received at 15883 bytes/sec], 1257251 bytes transferred using HTTP compression in 25 files, ratio 31%, 13.3 requests per connection
+(2 errors, 0 warnings, 0 messages)
